@@ -256,6 +256,15 @@ html, body {
   outline-offset: 2px;
 }
 
+.infinite-grid-canvas {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.infinite-grid-canvas::-webkit-scrollbar {
+  display: none;
+}
+
 /* Vercel Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
