@@ -7,6 +7,7 @@ import { ToolUploadForm } from "../components/ToolUploadForm";
 import { useToast } from "../contexts/ToastContext";
 import { Upload } from "lucide-react";
 import { uploadImage, validateImageFile, downloadAndUploadImage, deleteImage } from "../lib/storage";
+import { useSEO } from "../hooks/useSEO";
 
 interface UserSuggestion {
   id: string;
@@ -31,6 +32,13 @@ interface AdminEmail {
 }
 
 export function AdminPage() {
+  useSEO({
+    title: "Admin - toolss",
+    description: "toolss admin dashboard",
+    path: "/admin",
+    robots: "noindex, nofollow",
+  });
+
   const [user, setUser] = useState<User | null>(null);
   const [loading, setLoading] = useState(true);
   const [unauthorized, setUnauthorized] = useState(false);

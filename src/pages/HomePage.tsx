@@ -15,6 +15,8 @@ import { AuthMenuButton } from "../components/AuthMenu";
 
 // Hook imports
 import { useGitHubStars } from "../hooks/useGitHubStars";
+import { useSEO } from "../hooks/useSEO";
+import { DEFAULT_SEO } from "../lib/seo";
 
 interface SelectedImage {
   url: string;
@@ -24,6 +26,8 @@ interface SelectedImage {
 }
 
 export function HomePage() {
+  useSEO(DEFAULT_SEO);
+
   const [selectedImage, setSelectedImage] = useState<SelectedImage | null>(
     null,
   );

@@ -7,4 +7,4 @@ User-agent: *
 Disallow: /admin
 
 # Sitemap
-Sitemap: https://toolss.vercel.app/sitemap.xml
+Sitemap: https://toolss.anants.studio/sitemap.xml

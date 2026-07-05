@@ -6,8 +6,16 @@ import { useToast } from "../contexts/ToastContext";
 import { uploadImage, validateImageFile, downloadAndUploadImage } from "../lib/storage";
 import { Listbox } from "@headlessui/react";
 import categories from "@/constants/categories";
+import { useSEO } from "../hooks/useSEO";
 
 export function SubmitPage() {
+  useSEO({
+    title: "Submit a Tool - toolss",
+    description:
+      "Share your favorite AI tools, productivity apps, and startup resources with the toolss community. Submit a tool for review and help others discover it.",
+    path: "/submit",
+  });
+
   const navigate = useNavigate();
   const { showToast } = useToast();
   const [formData, setFormData] = useState({
